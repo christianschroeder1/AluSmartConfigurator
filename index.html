@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaierTest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="height: 97dvh; display: flex; flex-direction: column;">
+
+    <h1 id="h1" style="text-align: center;">AluSmart Konfigurator</h1>
+
+    <!-- Top panel -->
+    <div class="flex" style="height: 70vh;">
+        <!-- Left panel -->
+        <div class="bordered" style="flex: 1;"> 
+            <div id="renderwindow" class="renderwindow" style="height: 100%; position: relative;">
+                <a onclick="Zoom(1)" class="zoombutton bordered" style="position:absolute; height: 50px; width: 50px; bottom: 0px; right: 0px; ">+</a>
+                <a onclick="Zoom(-1)" class="zoombutton bordered" style="position:absolute; height: 50px; width: 50px; bottom: 0px; right: 50px; ">-</a>
+
+            </div>
+            
+
+        </div>
+        <!-- Right panel -->
+        <div id="panelcontainer" class="bordered" style="overflow-x:hidden; overflow-y: auto; max-width: 300px;max-height: 100%; text-align: center;"></div>
+    </div>
+
+    <!-- Bottom panel -->
+    <div class="" style="max-height: 30vh; ">
+        <div>
+            <pre id="billtext"></pre>
+        </div>
+    </div>
+    
+</body>
+
+
+<template id="modulepaneltemp">
+    <div class="modulepanel bordered">
+        <!-- <a href="http://127.0.0.1:5500/Konfigurator.html" class="removebutton">X</a> -->
+        <h2>modul 1</h2>
+                
+    </div>
+</template>
+
+
+<template id="addmodulebutton">
+
+    <div class="modulepanel bordered" style="align-content: center; width: 50px;">
+        <button style="height: 100px;" onclick="Addmodule "><p>NEUES <br> MODUL</p></button>
+    </div>
+
+</template>
+
+</html>
+
+<script type="module" src="main.js"></script>
